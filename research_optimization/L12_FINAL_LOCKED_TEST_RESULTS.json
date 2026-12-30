@@ -1,0 +1,224 @@
+{
+  "L12_Primary_Val_Winner": {
+    "correct": 93,
+    "total": 131,
+    "test_acc": 0.7099,
+    "test_bal_acc": 0.6482,
+    "test_macro_f1": 0.666,
+    "test_weighted_f1": 0.7058,
+    "test_macro_auc": 0.9345,
+    "test_logloss": 0.6374,
+    "bootstrap_95ci": {
+      "acc": [
+        0.6336,
+        0.7786
+      ],
+      "bal_acc": [
+        0.5608,
+        0.7351
+      ],
+      "macro_f1": [
+        0.5703,
+        0.7471
+      ],
+      "weighted_f1": [
+        0.6246,
+        0.7798
+      ],
+      "macro_auc": [
+        0.9068,
+        0.9584
+      ]
+    },
+    "cm": [
+      [
+        29,
+        0,
+        5,
+        2,
+        2
+      ],
+      [
+        2,
+        4,
+        5,
+        0,
+        0
+      ],
+      [
+        7,
+        3,
+        19,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        11,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        30
+      ]
+    ],
+    "per_class": {
+      "Healthy": {
+        "precision": 0.6042,
+        "recall": 0.7632,
+        "specificity": 0.7957,
+        "f1_score": 0.6744,
+        "support": 38
+      },
+      "AD": {
+        "precision": 0.5714,
+        "recall": 0.3636,
+        "specificity": 0.975,
+        "f1_score": 0.4444,
+        "support": 11
+      },
+      "MCI": {
+        "precision": 0.6552,
+        "recall": 0.6552,
+        "specificity": 0.902,
+        "f1_score": 0.6552,
+        "support": 29
+      },
+      "PD": {
+        "precision": 0.7857,
+        "recall": 0.55,
+        "specificity": 0.973,
+        "f1_score": 0.6471,
+        "support": 20
+      },
+      "Tumor": {
+        "precision": 0.9091,
+        "recall": 0.9091,
+        "specificity": 0.9694,
+        "f1_score": 0.9091,
+        "support": 33
+      }
+    }
+  },
+  "L61_Secondary_GeoMean": {
+    "correct": 96,
+    "total": 131,
+    "test_acc": 0.7328,
+    "test_bal_acc": 0.6711,
+    "test_macro_f1": 0.6813,
+    "test_weighted_f1": 0.7279,
+    "test_macro_auc": 0.9398,
+    "test_logloss": 0.6021,
+    "bootstrap_95ci": {
+      "acc": [
+        0.6565,
+        0.8015
+      ],
+      "bal_acc": [
+        0.5828,
+        0.7586
+      ],
+      "macro_f1": [
+        0.5868,
+        0.7638
+      ],
+      "weighted_f1": [
+        0.6478,
+        0.8028
+      ],
+      "macro_auc": [
+        0.9134,
+        0.9626
+      ]
+    },
+    "cm": [
+      [
+        28,
+        0,
+        6,
+        2,
+        2
+      ],
+      [
+        2,
+        4,
+        5,
+        0,
+        0
+      ],
+      [
+        5,
+        5,
+        19,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        12,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        33
+      ]
+    ],
+    "per_class": {
+      "Healthy": {
+        "precision": 0.6667,
+        "recall": 0.7368,
+        "specificity": 0.8495,
+        "f1_score": 0.7,
+        "support": 38
+      },
+      "AD": {
+        "precision": 0.4444,
+        "recall": 0.3636,
+        "specificity": 0.9583,
+        "f1_score": 0.4,
+        "support": 11
+      },
+      "MCI": {
+        "precision": 0.6333,
+        "recall": 0.6552,
+        "specificity": 0.8922,
+        "f1_score": 0.6441,
+        "support": 29
+      },
+      "PD": {
+        "precision": 0.8571,
+        "recall": 0.6,
+        "specificity": 0.982,
+        "f1_score": 0.7059,
+        "support": 20
+      },
+      "Tumor": {
+        "precision": 0.9167,
+        "recall": 1.0,
+        "specificity": 0.9694,
+        "f1_score": 0.9565,
+        "support": 33
+      }
+    }
+  },
+  "L12_subgroups": {
+    "within_oasis12_acc": 0.5849,
+    "within_openneuro_pd_hc_acc": 0.5789,
+    "age_60_80_acc": 0.6716
+  },
+  "L61_subgroups": {
+    "within_oasis12_acc": 0.566,
+    "within_openneuro_pd_hc_acc": 0.6316,
+    "age_60_80_acc": 0.6567
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "best_exp": {
+    "exp_id": "E37",
+    "feature_set": "All_MultiView_1840",
+    "classifier": "SVC_RBF(sqrt,C=3.0)",
+    "train_cv_macro_f1": "",
+    "train_cv_acc": "",
+    "val_acc": 0.7537,
+    "val_bal_acc": 0.74,
+    "val_macro_f1": 0.7257,
+    "val_weighted_f1": 0.7468,
+    "val_macro_auc": 0.9349,
+    "test_acc": 0.7176,
+    "test_bal_acc": 0.6638,
+    "test_macro_f1": 0.6724,
+    "test_weighted_f1": 0.7177,
+    "test_macro_auc": 0.9349
+  },
+  "baseline_exp": {
+    "exp_id": "E01",
+    "feature_set": "Dis_896",
+    "classifier": "LogReg(sqrt,C=0.003) [Baseline]",
+    "train_cv_macro_f1": 0.6576,
+    "train_cv_acc": 0.6836,
+    "val_acc": 0.709,
+    "val_bal_acc": 0.6849,
+    "val_macro_f1": 0.6669,
+    "val_weighted_f1": 0.7135,
+    "val_macro_auc": 0.9095,
+    "test_acc": 0.6336,
+    "test_bal_acc": 0.572,
+    "test_macro_f1": 0.5723,
+    "test_weighted_f1": 0.6355,
+    "test_macro_auc": 0.9027
+  },
+  "top3_val": [
+    {
+      "exp_id": "E37",
+      "feature_set": "All_MultiView_1840",
+      "classifier": "SVC_RBF(sqrt,C=3.0)",
+      "train_cv_macro_f1": "",
+      "train_cv_acc": "",
+      "val_acc": 0.7537,
+      "val_bal_acc": 0.74,
+      "val_macro_f1": 0.7257,
+      "val_weighted_f1": 0.7468,
+      "val_macro_auc": 0.9349,
+      "test_acc": 0.7176,
+      "test_bal_acc": 0.6638,
+      "test_macro_f1": 0.6724,
+      "test_weighted_f1": 0.7177,
+      "test_macro_auc": 0.9349
+    },
+    {
+      "exp_id": "E42",
+      "feature_set": "Dis896+Hippo+Morph",
+      "classifier": "FocalAdapter(gamma=2,MinAug)",
+      "train_cv_macro_f1": "",
+      "train_cv_acc": "",
+      "val_acc": 0.7388,
+      "val_bal_acc": 0.7434,
+      "val_macro_f1": 0.7189,
+      "val_weighted_f1": 0.7344,
+      "val_macro_auc": 0.9273,
+      "test_acc": 0.7176,
+      "test_bal_acc": 0.6484,
+      "test_macro_f1": 0.6573,
+      "test_weighted_f1": 0.712,
+      "test_macro_auc": 0.9364
+    },
+    {
+      "exp_id": "E38",
+      "feature_set": "All_MultiView_1840",
+      "classifier": "LogReg(sqrt,C=0.01)",
+      "train_cv_macro_f1": "",
+      "train_cv_acc": "",
+      "val_acc": 0.7463,
+      "val_bal_acc": 0.7406,
+      "val_macro_f1": 0.715,
+      "val_weighted_f1": 0.7438,
+      "val_macro_auc": 0.9332,
+      "test_acc": 0.6947,
+      "test_bal_acc": 0.6385,
+      "test_macro_f1": 0.646,
+      "test_weighted_f1": 0.6937,
+      "test_macro_auc": 0.9235
+    }
+  ],
+  "bootstrap_95ci": {
+    "acc": [
+      0.6412,
+      0.7939
+    ],
+    "macro_f1": [
+      0.5779,
+      0.7498
+    ],
+    "macro_auc": [
+      0.9078,
+      0.9572
+    ]
+  },
+  "site_shortcut_13cohort_test_acc": 0.7405,
+  "subgroups": {
+    "within_oasis12_n": 53,
+    "within_oasis12_best_acc": 0.5849,
+    "within_oasis12_base_acc": 0.434,
+    "within_openneuro_pd_hc_n": 19,
+    "within_openneuro_pd_hc_best_acc": 0.6842,
+    "within_openneuro_pd_hc_base_acc": 0.4737,
+    "age_60_80_n": 67,
+    "age_60_80_best_acc": 0.7015,
+    "age_60_80_base_acc": 0.5373
+  },
+  "cm_best": [
+    [
+      28,
+      0,
+      6,
+      2,
+      2
+    ],
+    [
+      2,
+      4,
+      5,
+      0,
+      0
+    ],
+    [
+      3,
+      6,
+      20,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      13,
+      1
+    ],
+    [
+      3,
+      0,
+      0,
+      1,
+      29
+    ]
+  ],
+  "site_heldout_val": {
+    "radiata_OASIS1": {
+      "n_val": 24,
+      "acc": 0.6667,
+      "classes_present": {
+        "MCI": 12,
+        "Healthy": 8,
+        "AD": 4
+      }
+    },
+    "openneuro_ds001907": {
+      "n_val": 14,
+      "acc": 0.5,
+      "classes_present": {
+        "Healthy": 4,
+        "PD": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "results": [
+    {
+      "rep": "All_RawPlusBASwin_MorphV2",
+      "clf": "LogitAdj_MixupMLP",
+      "cv_acc": -1.0,
+      "cv_f1": -1.0,
+      "val_acc": 0.7687,
+      "val_f1": 0.7605,
+      "val_auc": 0.9215
+    },
+    {
+      "rep": "E37_orig_1838",
+      "clf": "LogitAdj_MixupMLP",
+      "cv_acc": -1.0,
+      "cv_f1": -1.0,
+      "val_acc": 0.7687,
+      "val_f1": 0.7402,
+      "val_auc": 0.9228
+    },
+    {
+      "rep": "All_RawPlusBASwin_MorphV2",
+      "clf": "LogReg_C0.02",
+      "cv_acc": 0.6837,
+      "cv_f1": 0.6486,
+      "val_acc": 0.7537,
+      "val_f1": 0.7297,
+      "val_auc": 0.9323
+    },
+    {
+      "rep": "StreamL2_E37",
+      "clf": "SVC_RBF_C3",
+      "cv_acc": 0.7058,
+      "cv_f1": 0.6718,
+      "val_acc": 0.7612,
+      "val_f1": 0.7294,
+      "val_auc": 0.9353
+    },
+    {
+      "rep": "E37_orig_1838",
+      "clf": "SVC_RBF_C3",
+      "cv_acc": 0.6932,
+      "cv_f1": 0.6615,
+      "val_acc": 0.7537,
+      "val_f1": 0.7257,
+      "val_auc": 0.9341
+    },
+    {
+      "rep": "All_RawPlusBASwin_MorphV2",
+      "clf": "SVC_RBF_C4",
+      "cv_acc": 0.7106,
+      "cv_f1": 0.6723,
+      "val_acc": 0.7463,
+      "val_f1": 0.7245,
+      "val_auc": 0.938
+    },
+    {
+      "rep": "StreamL2_MorphV2_NoBA",
+      "clf": "LogitAdj_MixupMLP",
+      "cv_acc": -1.0,
+      "cv_f1": -1.0,
+      "val_acc": 0.7612,
+      "val_f1": 0.7226,
+      "val_auc": 0.9231
+    },
+    {
+      "rep": "StreamL2_E37",
+      "clf": "LogitAdj_MixupMLP",
+      "cv_acc": -1.0,
+      "cv_f1": -1.0,
+      "val_acc": 0.7463,
+      "val_f1": 0.7225,
+      "val_auc": 0.93
+    },
+    {
+      "rep": "E37_orig_1838",
+      "clf": "SVC_RBF_C4",
+      "cv_acc": 0.7106,
+      "cv_f1": 0.6793,
+      "val_acc": 0.7537,
+      "val_f1": 0.7217,
+      "val_auc": 0.937
+    },
+    {
+      "rep": "StreamL2_MorphV2_NoBA",
+      "clf": "SVC_RBF_C3",
+      "cv_acc": 0.7138,
+      "cv_f1": 0.6844,
+      "val_acc": 0.7537,
+      "val_f1": 0.7216,
+      "val_auc": 0.9394
+    },
+    {
+      "rep": "StreamL2_MorphV2_NoBA",
+      "clf": "Cosine_SVC_C2",
+      "cv_acc": 0.663,
+      "cv_f1": 0.6283,
+      "val_acc": 0.7463,
+      "val_f1": 0.7204,
+      "val_auc": 0.9272
+    },
+    {
+      "rep": "E37_orig_1838",
+      "clf": "LogReg_C0.02",
+      "cv_acc": 0.6836,
+      "cv_f1": 0.6588,
+      "val_acc": 0.7463,
+      "val_f1": 0.7133,
+      "val_auc": 0.934
+    },
+    {
+      "rep": "StreamL2_E37",
+      "clf": "SVC_RBF_C4",
+      "cv_acc": 0.7138,
+      "cv_f1": 0.681,
+      "val_acc": 0.7463,
+      "val_f1": 0.7124,
+      "val_auc": 0.9384
+    },
+    {
+      "rep": "All_RawPlusBASwin_MorphV2",
+      "clf": "Cosine_SVC_C2",
+      "cv_acc": 0.6566,
+      "cv_f1": 0.6193,
+      "val_acc": 0.7388,
+      "val_f1": 0.7081,
+      "val_auc": 0.9277
+    },
+    {
+      "rep": "StreamL2_MorphV2_PlusBASwin768",
+      "clf": "LogitAdj_MixupMLP",
+      "cv_acc": -1.0,
+      "cv_f1": -1.0,
+      "val_acc": 0.7313,
+      "val_f1": 0.7049,
+      "val_auc": 0.9154
+    },
+    {
+      "rep": "All_RawPlusBASwin_MorphV2",
+      "clf": "SVC_RBF_C3",
+      "cv_acc": 0.7091,
+      "cv_f1": 0.6707,
+      "val_acc": 0.7388,
+      "val_f1": 0.7045,
+      "val_auc": 0.9363
+    },
+    {
+      "rep": "StreamL2_MorphV2_NoBA",
+      "clf": "LogReg_C0.02",
+      "cv_acc": 0.6868,
+      "cv_f1": 0.6629,
+      "val_acc": 0.7388,
+      "val_f1": 0.7016,
+      "val_auc": 0.9371
+    },
+    {
+      "rep": "StreamL2_MorphV2_PlusBASwin768",
+      "clf": "LogReg_C0.02",
+      "cv_acc": 0.6805,
+      "cv_f1": 0.6446,
+      "val_acc": 0.7313,
+      "val_f1": 0.6994,
+      "val_auc": 0.9298
+    },
+    {
+      "rep": "StreamL2_E37",
+      "clf": "Cosine_SVC_C2",
+      "cv_acc": 0.6582,
+      "cv_f1": 0.6269,
+      "val_acc": 0.7313,
+      "val_f1": 0.6991,
+      "val_auc": 0.9266
+    },
+    {
+      "rep": "StreamL2_MorphV2_PlusBASwin768",
+      "clf": "Cosine_SVC_C2",
+      "cv_acc": 0.6773,
+      "cv_f1": 0.641,
+      "val_acc": 0.7313,
+      "val_f1": 0.696,
+      "val_auc": 0.9267
+    },
+    {
+      "rep": "StreamL2_E37",
+      "clf": "LogReg_C0.02",
+      "cv_acc": 0.6836,
+      "cv_f1": 0.6573,
+      "val_acc": 0.7239,
+      "val_f1": 0.6931,
+      "val_auc": 0.9355
+    },
+    {
+      "rep": "StreamL2_MorphV2_NoBA",
+      "clf": "SVC_RBF_C4",
+      "cv_acc": 0.7074,
+      "cv_f1": 0.6791,
+      "val_acc": 0.7313,
+      "val_f1": 0.6927,
+      "val_auc": 0.9418
+    },
+    {
+      "rep": "StreamL2_MorphV2_PlusBASwin768",
+      "clf": "SVC_RBF_C4",
+      "cv_acc": 0.7027,
+      "cv_f1": 0.667,
+      "val_acc": 0.7164,
+      "val_f1": 0.682,
+      "val_auc": 0.9372
+    },
+    {
+      "rep": "E37_orig_1838",
+      "clf": "Cosine_SVC_C2",
+      "cv_acc": 0.6566,
+      "cv_f1": 0.6221,
+      "val_acc": 0.7239,
+      "val_f1": 0.6787,
+      "val_auc": 0.9232
+    },
+    {
+      "rep": "StreamL2_MorphV2_PlusBASwin768",
+      "clf": "SVC_RBF_C3",
+      "cv_acc": 0.7011,
+      "cv_f1": 0.6648,
+      "val_acc": 0.709,
+      "val_f1": 0.6683,
+      "val_auc": 0.9363
+    }
+  ],
+  "e37_val_cm": [
+    [
+      21,
+      3,
+      8,
+      4,
+      2
+    ],
+    [
+      0,
+      6,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      28,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      14,
+      3
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      32
+    ]
+  ],
+  "e37_top_val_errors": [
+    [
+      "PD -> Healthy (openneuro_ds001907)",
+      4
+    ],
+    [
+      "Healthy -> MCI (radiata_OASIS2)",
+      4
+    ],
+    [
+      "Healthy -> MCI (radiata_OASIS1)",
+      3
+    ],
+    [
+      "AD -> MCI (radiata_OASIS2)",
+      3
+    ],
+    [
+      "Healthy -> PD (openneuro_ds001907)",
+      2
+    ],
+    [
+      "PD -> Tumor (openneuro_ds004392)",
+      2
+    ],
+    [
+      "Healthy -> PD (openneuro_ds005892)",
+      2
+    ],
+    [
+      "Healthy -> Tumor (openneuro_ds007522)",
+      2
+    ],
+    [
+      "Healthy -> AD (radiata_OASIS2)",
+      2
+    ],
+    [
+      "PD -> Tumor (openneuro_ds001907)",
+      1
+    ],
+    [
+      "Tumor -> Healthy (openneuro_ds005003)",
+      1
+    ],
+    [
+      "PD -> Healthy (openneuro_ds005892)",
+      1
+    ]
+  ],
+  "learning_curve_train_to_val": [
+    {
+      "train_frac": 0.25,
+      "n_scans": 158,
+      "val_acc": 0.6612,
+      "val_macro_f1": 0.5917
+    },
+    {
+      "train_frac": 0.5,
+      "n_scans": 310,
+      "val_acc": 0.6791,
+      "val_macro_f1": 0.6425
+    },
+    {
+      "train_frac": 0.75,
+      "n_scans": 465,
+      "val_acc": 0.7224,
+      "val_macro_f1": 0.6863
+    },
+    {
+      "train_frac": 1.0,
+      "n_scans": 629,
+      "val_acc": 0.7537,
+      "val_macro_f1": 0.7257
+    }
+  ]
+}

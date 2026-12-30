@@ -1,0 +1,56 @@
+[
+  {
+    "rep": "E37_orig_1838",
+    "model": "FixedLogitAdjMLP",
+    "train_5fold_cv_acc": 0.6947,
+    "train_5fold_cv_f1": 0.6688,
+    "val_acc": 0.7313,
+    "val_macro_f1": 0.7044,
+    "val_auc": 0.9242
+  },
+  {
+    "rep": "E37_orig_1838",
+    "model": "Blend_50SVC_50MLP",
+    "train_5fold_cv_acc": 0.6964,
+    "train_5fold_cv_f1": 0.6642,
+    "val_acc": 0.7687,
+    "val_macro_f1": 0.7394,
+    "val_auc": 0.9375
+  },
+  {
+    "rep": "StreamL2_MorphV2_NoBA",
+    "model": "FixedLogitAdjMLP",
+    "train_5fold_cv_acc": 0.7011,
+    "train_5fold_cv_f1": 0.68,
+    "val_acc": 0.7164,
+    "val_macro_f1": 0.6874,
+    "val_auc": 0.9273
+  },
+  {
+    "rep": "StreamL2_MorphV2_NoBA",
+    "model": "Blend_50SVC_50MLP",
+    "train_5fold_cv_acc": 0.6995,
+    "train_5fold_cv_f1": 0.6715,
+    "val_acc": 0.7463,
+    "val_macro_f1": 0.7179,
+    "val_auc": 0.9395
+  },
+  {
+    "rep": "All_RawPlusBASwin_MorphV2",
+    "model": "FixedLogitAdjMLP",
+    "train_5fold_cv_acc": 0.6868,
+    "train_5fold_cv_f1": 0.6491,
+    "val_acc": 0.7239,
+    "val_macro_f1": 0.6948,
+    "val_auc": 0.9268
+  },
+  {
+    "rep": "All_RawPlusBASwin_MorphV2",
+    "model": "Blend_50SVC_50MLP",
+    "train_5fold_cv_acc": 0.7075,
+    "train_5fold_cv_f1": 0.6715,
+    "val_acc": 0.7313,
+    "val_macro_f1": 0.7051,
+    "val_auc": 0.9398
+  }
+]

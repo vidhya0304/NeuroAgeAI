@@ -1,0 +1,211 @@
+{
+  "n_test": 131,
+  "best_epoch": 6,
+  "val_macro_f1": 0.666889987702398,
+  "test_accuracy": 0.6335877862595419,
+  "test_macro_f1": 0.5722822226381137,
+  "test_weighted_f1": 0.6354785031359758,
+  "test_macro_ovr_auc": 0.902664814659136,
+  "confusion_matrix": [
+    [
+      21,
+      1,
+      8,
+      7,
+      1
+    ],
+    [
+      2,
+      2,
+      7,
+      0,
+      0
+    ],
+    [
+      3,
+      9,
+      17,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      12,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      31
+    ]
+  ],
+  "classes": [
+    "Healthy",
+    "AD",
+    "MCI",
+    "PD",
+    "Tumor"
+  ],
+  "classification_report": {
+    "Healthy": {
+      "precision": 0.6,
+      "recall": 0.5526315789473685,
+      "f1-score": 0.5753424657534246,
+      "support": 38.0
+    },
+    "AD": {
+      "precision": 0.16666666666666666,
+      "recall": 0.18181818181818182,
+      "f1-score": 0.17391304347826086,
+      "support": 11.0
+    },
+    "MCI": {
+      "precision": 0.53125,
+      "recall": 0.5862068965517241,
+      "f1-score": 0.5573770491803278,
+      "support": 29.0
+    },
+    "PD": {
+      "precision": 0.631578947368421,
+      "recall": 0.6,
+      "f1-score": 0.6153846153846154,
+      "support": 20.0
+    },
+    "Tumor": {
+      "precision": 0.9393939393939394,
+      "recall": 0.9393939393939394,
+      "f1-score": 0.9393939393939394,
+      "support": 33.0
+    },
+    "accuracy": 0.6335877862595419,
+    "macro avg": {
+      "precision": 0.5737779106858054,
+      "recall": 0.5720101193422428,
+      "f1-score": 0.5722822226381137,
+      "support": 131.0
+    },
+    "weighted avg": {
+      "precision": 0.638711162448105,
+      "recall": 0.6335877862595419,
+      "f1-score": 0.6354785031359758,
+      "support": 131.0
+    }
+  },
+  "source_audit": {
+    "AD__Radiata_MNI": {
+      "n": 11,
+      "acc": 0.1818
+    },
+    "Healthy__OpenNeuro": {
+      "n": 21,
+      "acc": 0.619
+    },
+    "Healthy__Radiata_MNI": {
+      "n": 17,
+      "acc": 0.4706
+    },
+    "MCI__Radiata_MNI": {
+      "n": 29,
+      "acc": 0.5862
+    },
+    "PD__OpenNeuro": {
+      "n": 20,
+      "acc": 0.6
+    },
+    "Tumor__BraTS23": {
+      "n": 12,
+      "acc": 1.0
+    },
+    "Tumor__OpenNeuro": {
+      "n": 21,
+      "acc": 0.9048
+    }
+  },
+  "exact_dataset_audit": {
+    "AD__radiata_OASIS1": {
+      "n": 5,
+      "acc": 0.2
+    },
+    "AD__radiata_OASIS2": {
+      "n": 6,
+      "acc": 0.1667
+    },
+    "Healthy__openneuro_ds001907": {
+      "n": 6,
+      "acc": 0.6667
+    },
+    "Healthy__openneuro_ds005892": {
+      "n": 3,
+      "acc": 0.3333
+    },
+    "Healthy__openneuro_ds007522": {
+      "n": 9,
+      "acc": 0.6667
+    },
+    "Healthy__openneuro_ds007561": {
+      "n": 3,
+      "acc": 0.6667
+    },
+    "Healthy__radiata_DLBS": {
+      "n": 4,
+      "acc": 1.0
+    },
+    "Healthy__radiata_OASIS1": {
+      "n": 9,
+      "acc": 0.4444
+    },
+    "Healthy__radiata_OASIS2": {
+      "n": 4,
+      "acc": 0.0
+    },
+    "MCI__radiata_OASIS1": {
+      "n": 10,
+      "acc": 0.6
+    },
+    "MCI__radiata_OASIS2": {
+      "n": 19,
+      "acc": 0.5789
+    },
+    "PD__openneuro_ds001907": {
+      "n": 6,
+      "acc": 0.1667
+    },
+    "PD__openneuro_ds004392": {
+      "n": 10,
+      "acc": 0.8
+    },
+    "PD__openneuro_ds005892": {
+      "n": 4,
+      "acc": 0.75
+    },
+    "Tumor__brats23_gli": {
+      "n": 8,
+      "acc": 1.0
+    },
+    "Tumor__brats23_men": {
+      "n": 4,
+      "acc": 1.0
+    },
+    "Tumor__openneuro_ds004717": {
+      "n": 7,
+      "acc": 0.8571
+    },
+    "Tumor__openneuro_ds005003": {
+      "n": 6,
+      "acc": 0.8333
+    },
+    "Tumor__openneuro_ds007345": {
+      "n": 8,
+      "acc": 1.0
+    }
+  },
+  "age_matched_60_80_audit": {
+    "n": 67,
+    "acc": 0.5373,
+    "macro_f1": 0.5338
+  }
+}

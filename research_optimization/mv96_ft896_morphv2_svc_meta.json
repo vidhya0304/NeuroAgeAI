@@ -1,0 +1,40 @@
+{
+  "artifact_path": "D:\\NeuroAgeAI\\research_optimization\\mv96_ft896_morphv2_svc.pkl",
+  "size_bytes": 3463022,
+  "sha256": "73988611f8f08832ad573ffe26f294695150887245aa0f9f56d670d7c666adcd",
+  "model_name": "5_MV96_FT896_MorphV2_SVC",
+  "classes": [
+    "Healthy",
+    "AD",
+    "MCI",
+    "PD",
+    "Tumor"
+  ],
+  "feature_dim": 940,
+  "stream_dims": {
+    "mv96_3d": 128,
+    "mv96_25d_attn": 768,
+    "morph_v2": 44
+  },
+  "svc_params": {
+    "kernel": "rbf",
+    "C": 3.0,
+    "gamma": "scale",
+    "class_weight": {
+      "0": 0.759225235855989,
+      "1": 1.4111269652593317,
+      "2": 0.8973832963797586,
+      "3": 1.0970508025366328,
+      "4": 0.8352136999682879
+    },
+    "probability": true,
+    "random_state": 42
+  },
+  "train_n": 629,
+  "val_verification": {
+    "n": 134,
+    "val_acc": 0.7313,
+    "val_macro_f1": 0.6992,
+    "val_auc": 0.941
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "Home": {
+    "exceptions": [],
+    "buttons": [
+      "Initialize MRI Acquisition  \u2192"
+    ],
+    "markdown_count": 2,
+    "html_count": 7,
+    "title": [],
+    "subheader": []
+  },
+  "Upload MRI": {
+    "exceptions": [],
+    "buttons": [],
+    "markdown_count": 2,
+    "html_count": 4,
+    "title": [],
+    "subheader": []
+  },
+  "Results": {
+    "exceptions": [],
+    "buttons": [
+      "Go to Upload MRI \u2192"
+    ],
+    "markdown_count": 2,
+    "html_count": 4,
+    "title": [],
+    "subheader": []
+  },
+  "Disease Screening": {
+    "exceptions": [],
+    "buttons": [],
+    "markdown_count": 2,
+    "html_count": 4,
+    "title": [],
+    "subheader": []
+  },
+  "Download Report": {
+    "exceptions": [],
+    "buttons": [
+      "Go to Upload MRI \u2192"
+    ],
+    "markdown_count": 2,
+    "html_count": 4,
+    "title": [],
+    "subheader": []
+  }
+}

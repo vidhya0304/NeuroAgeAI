@@ -1,0 +1,177 @@
+{
+  "best_epoch": 7,
+  "total_sec": 5867.8,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1355,
+      "val_orig_acc": 0.6343,
+      "val_orig_f1": 0.5095,
+      "val_tta_acc": 0.6567,
+      "val_tta_f1": 0.5284,
+      "val_tta_auc": 0.8949,
+      "sec": 590.4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9353,
+      "val_orig_acc": 0.6418,
+      "val_orig_f1": 0.516,
+      "val_tta_acc": 0.6567,
+      "val_tta_f1": 0.5218,
+      "val_tta_auc": 0.8972,
+      "sec": 652.4
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8424,
+      "val_orig_acc": 0.6418,
+      "val_orig_f1": 0.5034,
+      "val_tta_acc": 0.6418,
+      "val_tta_f1": 0.4822,
+      "val_tta_auc": 0.896,
+      "sec": 650.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8244,
+      "val_orig_acc": 0.5522,
+      "val_orig_f1": 0.5151,
+      "val_tta_acc": 0.5448,
+      "val_tta_f1": 0.5034,
+      "val_tta_auc": 0.9025,
+      "sec": 674.6
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.789,
+      "val_orig_acc": 0.5373,
+      "val_orig_f1": 0.508,
+      "val_tta_acc": 0.5373,
+      "val_tta_f1": 0.5058,
+      "val_tta_auc": 0.8987,
+      "sec": 688.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7297,
+      "val_orig_acc": 0.5821,
+      "val_orig_f1": 0.5452,
+      "val_tta_acc": 0.6119,
+      "val_tta_f1": 0.5566,
+      "val_tta_auc": 0.9024,
+      "sec": 716.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.766,
+      "val_orig_acc": 0.6269,
+      "val_orig_f1": 0.5832,
+      "val_tta_acc": 0.6269,
+      "val_tta_f1": 0.5714,
+      "val_tta_auc": 0.9028,
+      "sec": 589.4
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7562,
+      "val_orig_acc": 0.5746,
+      "val_orig_f1": 0.5291,
+      "val_tta_acc": 0.6045,
+      "val_tta_f1": 0.5481,
+      "val_tta_auc": 0.9026,
+      "sec": 590.3
+    }
+  ],
+  "val_attn_by_class": {
+    "Healthy": {
+      "central_ref": 0.31,
+      "left_hippo_mtl": 0.1628,
+      "right_hippo_mtl": 0.1603,
+      "midbrain_bg_pd": 0.1354,
+      "dorsal_precuneus": 0.2314
+    },
+    "AD": {
+      "central_ref": 0.3542,
+      "left_hippo_mtl": 0.1297,
+      "right_hippo_mtl": 0.1373,
+      "midbrain_bg_pd": 0.1341,
+      "dorsal_precuneus": 0.2447
+    },
+    "MCI": {
+      "central_ref": 0.3388,
+      "left_hippo_mtl": 0.1295,
+      "right_hippo_mtl": 0.127,
+      "midbrain_bg_pd": 0.1305,
+      "dorsal_precuneus": 0.2743
+    },
+    "PD": {
+      "central_ref": 0.3024,
+      "left_hippo_mtl": 0.1752,
+      "right_hippo_mtl": 0.1541,
+      "midbrain_bg_pd": 0.1468,
+      "dorsal_precuneus": 0.2215
+    },
+    "Tumor": {
+      "central_ref": 0.2332,
+      "left_hippo_mtl": 0.1815,
+      "right_hippo_mtl": 0.1695,
+      "midbrain_bg_pd": 0.1929,
+      "dorsal_precuneus": 0.2228
+    }
+  },
+  "posthoc_val_comparison": {
+    "End2End_BestVal_TTA": {
+      "val_acc": 0.6269,
+      "val_f1": 0.5714,
+      "val_auc": 0.9028
+    },
+    "FineTuned896_MorphV2_SVC": {
+      "val_acc": 0.7313,
+      "val_f1": 0.6992,
+      "val_auc": 0.941
+    },
+    "Blend_50End2EndTTA_50SVC": {
+      "val_acc": 0.7239,
+      "val_f1": 0.6853,
+      "val_auc": 0.9346
+    }
+  },
+  "val_cm_best_tta": [
+    [
+      12,
+      5,
+      8,
+      11,
+      2
+    ],
+    [
+      0,
+      4,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      21,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      13,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      34
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+model,class,precision,recall,specificity,f1_score,support
+L12_E37_StreamL2_PowerTrans_SVC,Healthy,0.6042,0.7632,0.7957,0.6744,38
+L12_E37_StreamL2_PowerTrans_SVC,AD,0.5714,0.3636,0.975,0.4444,11
+L12_E37_StreamL2_PowerTrans_SVC,MCI,0.6552,0.6552,0.902,0.6552,29
+L12_E37_StreamL2_PowerTrans_SVC,PD,0.7857,0.55,0.973,0.6471,20
+L12_E37_StreamL2_PowerTrans_SVC,Tumor,0.9091,0.9091,0.9694,0.9091,33
+L61_GeoMean_Ensemble,Healthy,0.6667,0.7368,0.8495,0.7,38
+L61_GeoMean_Ensemble,AD,0.4444,0.3636,0.9583,0.4,11
+L61_GeoMean_Ensemble,MCI,0.6333,0.6552,0.8922,0.6441,29
+L61_GeoMean_Ensemble,PD,0.8571,0.6,0.982,0.7059,20
+L61_GeoMean_Ensemble,Tumor,0.9167,1.0,0.9694,0.9565,33

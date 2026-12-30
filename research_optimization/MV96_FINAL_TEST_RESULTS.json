@@ -1,0 +1,677 @@
+{
+  "models_locked_test": {
+    "2_E37_Blend_50SVC_50FixedMLP (Primary Val Winner)": {
+      "test_acc": 0.7023,
+      "test_bal_acc": 0.6382,
+      "test_macro_f1": 0.6505,
+      "test_weighted_f1": 0.6981,
+      "test_macro_auc": 0.9365,
+      "cm": [
+        [
+          29,
+          0,
+          5,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          5,
+          5,
+          19,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          10,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          30
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.617,
+          "recall": 0.7632,
+          "specificity": 0.8065,
+          "f1_score": 0.6824,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.4444,
+          "recall": 0.3636,
+          "specificity": 0.9583,
+          "f1_score": 0.4,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6552,
+          "recall": 0.6552,
+          "specificity": 0.902,
+          "f1_score": 0.6552,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.7692,
+          "recall": 0.5,
+          "specificity": 0.973,
+          "f1_score": 0.6061,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "specificity": 0.9694,
+          "f1_score": 0.9091,
+          "support": 33
+        }
+      }
+    },
+    "6_Joint_E37_MV96_MorphV2_SVC": {
+      "test_acc": 0.7328,
+      "test_bal_acc": 0.668,
+      "test_macro_f1": 0.6834,
+      "test_weighted_f1": 0.7257,
+      "test_macro_auc": 0.9334,
+      "cm": [
+        [
+          28,
+          0,
+          6,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          20,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.6364,
+          "recall": 0.7368,
+          "specificity": 0.828,
+          "f1_score": 0.6829,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.5714,
+          "recall": 0.3636,
+          "specificity": 0.975,
+          "f1_score": 0.4444,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6452,
+          "recall": 0.6897,
+          "specificity": 0.8922,
+          "f1_score": 0.6667,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.8462,
+          "recall": 0.55,
+          "specificity": 0.982,
+          "f1_score": 0.6667,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9167,
+          "recall": 1.0,
+          "specificity": 0.9694,
+          "f1_score": 0.9565,
+          "support": 33
+        }
+      }
+    },
+    "7_Joint_E37_MV96Fixed_MorphV2_SVC": {
+      "test_acc": 0.7252,
+      "test_bal_acc": 0.6611,
+      "test_macro_f1": 0.6742,
+      "test_weighted_f1": 0.7188,
+      "test_macro_auc": 0.9333,
+      "cm": [
+        [
+          28,
+          0,
+          6,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          4,
+          19,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.6364,
+          "recall": 0.7368,
+          "specificity": 0.828,
+          "f1_score": 0.6829,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.5,
+          "recall": 0.3636,
+          "specificity": 0.9667,
+          "f1_score": 0.4211,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6333,
+          "recall": 0.6552,
+          "specificity": 0.8922,
+          "f1_score": 0.6441,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.8462,
+          "recall": 0.55,
+          "specificity": 0.982,
+          "f1_score": 0.6667,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9167,
+          "recall": 1.0,
+          "specificity": 0.9694,
+          "f1_score": 0.9565,
+          "support": 33
+        }
+      }
+    },
+    "9_MetaBlend_E37Blend_plus_MV96SVC": {
+      "test_acc": 0.7405,
+      "test_bal_acc": 0.678,
+      "test_macro_f1": 0.6876,
+      "test_weighted_f1": 0.7355,
+      "test_macro_auc": 0.9368,
+      "cm": [
+        [
+          28,
+          0,
+          6,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          5,
+          20,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.6829,
+          "recall": 0.7368,
+          "specificity": 0.8602,
+          "f1_score": 0.7089,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.4444,
+          "recall": 0.3636,
+          "specificity": 0.9583,
+          "f1_score": 0.4,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6452,
+          "recall": 0.6897,
+          "specificity": 0.8922,
+          "f1_score": 0.6667,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.8571,
+          "recall": 0.6,
+          "specificity": 0.982,
+          "f1_score": 0.7059,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9167,
+          "recall": 1.0,
+          "specificity": 0.9694,
+          "f1_score": 0.9565,
+          "support": 33
+        }
+      }
+    },
+    "5_MV96_FT896_MorphV2_SVC": {
+      "test_acc": 0.7405,
+      "test_bal_acc": 0.6828,
+      "test_macro_f1": 0.69,
+      "test_weighted_f1": 0.7369,
+      "test_macro_auc": 0.9275,
+      "cm": [
+        [
+          27,
+          0,
+          7,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          5,
+          20,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.6923,
+          "recall": 0.7105,
+          "specificity": 0.871,
+          "f1_score": 0.7013,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.4444,
+          "recall": 0.3636,
+          "specificity": 0.9583,
+          "f1_score": 0.4,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.625,
+          "recall": 0.6897,
+          "specificity": 0.8824,
+          "f1_score": 0.6557,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.8125,
+          "recall": 0.65,
+          "specificity": 0.973,
+          "f1_score": 0.7222,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9429,
+          "recall": 1.0,
+          "specificity": 0.9796,
+          "f1_score": 0.9706,
+          "support": 33
+        }
+      }
+    },
+    "3_MV96_End2End_BestVal_TTA": {
+      "test_acc": 0.6412,
+      "test_bal_acc": 0.6449,
+      "test_macro_f1": 0.6023,
+      "test_weighted_f1": 0.6217,
+      "test_macro_auc": 0.9187,
+      "cm": [
+        [
+          11,
+          1,
+          9,
+          16,
+          1
+        ],
+        [
+          1,
+          6,
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          20,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          14,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.7333,
+          "recall": 0.2895,
+          "specificity": 0.957,
+          "f1_score": 0.4151,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.4,
+          "recall": 0.5455,
+          "specificity": 0.925,
+          "f1_score": 0.4615,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6061,
+          "recall": 0.6897,
+          "specificity": 0.8725,
+          "f1_score": 0.6452,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.4667,
+          "recall": 0.7,
+          "specificity": 0.8559,
+          "f1_score": 0.56,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.8684,
+          "recall": 1.0,
+          "specificity": 0.949,
+          "f1_score": 0.9296,
+          "support": 33
+        }
+      }
+    },
+    "4_MV96_End2End_FixedEp8_TTA": {
+      "test_acc": 0.687,
+      "test_bal_acc": 0.71,
+      "test_macro_f1": 0.6525,
+      "test_weighted_f1": 0.665,
+      "test_macro_auc": 0.9173,
+      "cm": [
+        [
+          11,
+          1,
+          9,
+          16,
+          1
+        ],
+        [
+          0,
+          7,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          21,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          18,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          33
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.9167,
+          "recall": 0.2895,
+          "specificity": 0.9892,
+          "f1_score": 0.44,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.4375,
+          "recall": 0.6364,
+          "specificity": 0.925,
+          "f1_score": 0.5185,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6176,
+          "recall": 0.7241,
+          "specificity": 0.8725,
+          "f1_score": 0.6667,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.5294,
+          "recall": 0.9,
+          "specificity": 0.8559,
+          "f1_score": 0.6667,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9429,
+          "recall": 1.0,
+          "specificity": 0.9796,
+          "f1_score": 0.9706,
+          "support": 33
+        }
+      }
+    },
+    "1_E37_SVC_RBF (Reference)": {
+      "test_acc": 0.7328,
+      "test_bal_acc": 0.6705,
+      "test_macro_f1": 0.688,
+      "test_weighted_f1": 0.727,
+      "test_macro_auc": 0.9351,
+      "cm": [
+        [
+          28,
+          0,
+          6,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          23,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          30
+        ]
+      ],
+      "per_class": {
+        "Healthy": {
+          "precision": 0.6364,
+          "recall": 0.7368,
+          "specificity": 0.828,
+          "f1_score": 0.6829,
+          "support": 38
+        },
+        "AD": {
+          "precision": 0.6667,
+          "recall": 0.3636,
+          "specificity": 0.9833,
+          "f1_score": 0.4706,
+          "support": 11
+        },
+        "MCI": {
+          "precision": 0.6765,
+          "recall": 0.7931,
+          "specificity": 0.8922,
+          "f1_score": 0.7302,
+          "support": 29
+        },
+        "PD": {
+          "precision": 0.7857,
+          "recall": 0.55,
+          "specificity": 0.973,
+          "f1_score": 0.6471,
+          "support": 20
+        },
+        "Tumor": {
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "specificity": 0.9694,
+          "f1_score": 0.9091,
+          "support": 33
+        }
+      }
+    }
+  },
+  "primary_winner_bootstrap_95ci": {
+    "acc": [
+      0.626,
+      0.7786
+    ],
+    "macro_f1": [
+      0.5531,
+      0.7275
+    ],
+    "macro_auc": [
+      0.9091,
+      0.9594
+    ]
+  },
+  "mv96_site_shortcut_13cohort_test_acc": 0.8244,
+  "primary_winner_subgroups": {
+    "within_oasis12_acc": 0.5849,
+    "within_openneuro_pd_hc_acc": 0.5263,
+    "age_60_80_acc": 0.6418
+  },
+  "joint_mv96_subgroups": {
+    "within_oasis12_acc": 0.5849,
+    "within_openneuro_pd_hc_acc": 0.5789,
+    "age_60_80_acc": 0.6716
+  }
+}

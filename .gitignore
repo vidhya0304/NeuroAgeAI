@@ -1,0 +1,62 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & Jupyter checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets, environment variables, and credentials
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Logs, runtime PIDs, backups, and OS/editor temp files
+logs/
+*.log
+*.pid
+backups/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# MRI neuroimaging datasets & extracted array caches (privacy + size)
+*.nii
+*.nii.gz
+*.dcm
+*.npy
+*.npz
+*.pt
+harmonized_brain_age/
+disease_classification/raw/
+disease_classification/processed/
+disease_classification/cache/
+research_optimization/cache/
+features/
+features_aligned/
+
+# Large model checkpoints (>50-100 MB GitHub file limit; use Git LFS or external storage)
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.safetensors
+*.pkl
+*.joblib
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

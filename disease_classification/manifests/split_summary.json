@@ -1,0 +1,60 @@
+{
+  "total_scans": 894,
+  "total_subjects": 752,
+  "splits": {
+    "train": {
+      "scans": 629,
+      "unique_subjects": 526,
+      "class_scans": {
+        "Healthy": 190,
+        "AD": 55,
+        "MCI": 136,
+        "PD": 91,
+        "Tumor": 157
+      },
+      "class_subjects": {
+        "Healthy": 164,
+        "AD": 40,
+        "MCI": 99,
+        "PD": 78,
+        "Tumor": 157
+      }
+    },
+    "val": {
+      "scans": 134,
+      "unique_subjects": 113,
+      "class_scans": {
+        "Healthy": 38,
+        "AD": 9,
+        "MCI": 31,
+        "PD": 22,
+        "Tumor": 34
+      },
+      "class_subjects": {
+        "Healthy": 35,
+        "AD": 8,
+        "MCI": 22,
+        "PD": 17,
+        "Tumor": 34
+      }
+    },
+    "test": {
+      "scans": 131,
+      "unique_subjects": 113,
+      "class_scans": {
+        "Healthy": 38,
+        "AD": 11,
+        "MCI": 29,
+        "PD": 20,
+        "Tumor": 33
+      },
+      "class_subjects": {
+        "Healthy": 35,
+        "AD": 9,
+        "MCI": 21,
+        "PD": 17,
+        "Tumor": 33
+      }
+    }
+  }
+}

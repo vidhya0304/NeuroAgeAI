@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#B58A59"
+backgroundColor = "#080808"
+secondaryBackgroundColor = "#101010"
+textColor = "#E8E0D3"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+fileWatcherType = "none"
+runOnSave = false
+maxUploadSize = 512
+
+[browser]
+gatherUsageStats = false

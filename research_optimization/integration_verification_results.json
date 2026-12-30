@@ -1,0 +1,94 @@
+{
+  "load_disease_assets_sec": 2.54,
+  "load_harmonized_ba_assets_sec": 1.63,
+  "peak_process_rss_gb": 0.9,
+  "val_npy_sample": {
+    "subject_uid": "radiata_OASIS1_OASIS10223",
+    "true_class": "AD",
+    "predicted_class": "AD",
+    "confidence": 0.5223,
+    "model_used": "5_MV96_FT896_MorphV2_SVC",
+    "feature_dim": 940,
+    "inf_sec": 4.89,
+    "view_attention": {
+      "central_ref": 0.3333,
+      "left_hippo_mtl": 0.1485,
+      "right_hippo_mtl": 0.1567,
+      "midbrain_bg_pd": 0.1152,
+      "dorsal_precuneus": 0.2463
+    }
+  },
+  "fallback_test": {
+    "is_fallback": true,
+    "model_used": "HybridDiseaseMRIModel (Fallback Baseline: Simulated missing SVC pkl)"
+  },
+  "brain_age_parity": {
+    "sample": "brats23_gli__BraTS-GLI-00078-000__t1n.npy",
+    "before_hybrid_age": 48.05,
+    "after_hybrid_age": 48.05,
+    "before_normative_z": -2.0,
+    "after_normative_z": -2.0,
+    "cam_exists": true,
+    "unified_sec": 7.14
+  },
+  "val_nii_unified": {
+    "subject_uid": "openneuro_ds001907_sub-RC4110",
+    "true_class": "Healthy",
+    "predicted_class": "PD",
+    "confidence": 0.7486,
+    "model_used": "5_MV96_FT896_MorphV2_SVC",
+    "ba_hybrid_age": 38.91,
+    "unified_nii_sec": 10.64
+  },
+  "apptest_empty_pages_diff": {
+    "Home": {
+      "exceptions": [],
+      "buttons": [
+        "Initialize MRI Acquisition  \u2192"
+      ],
+      "markdown_count": 2,
+      "html_count": 7,
+      "title": [],
+      "subheader": []
+    },
+    "Upload MRI": {
+      "exceptions": [],
+      "buttons": [],
+      "markdown_count": 2,
+      "html_count": 4,
+      "title": [],
+      "subheader": []
+    },
+    "Results": {
+      "exceptions": [],
+      "buttons": [
+        "Go to Upload MRI \u2192"
+      ],
+      "markdown_count": 2,
+      "html_count": 4,
+      "title": [],
+      "subheader": []
+    },
+    "Disease Screening": {
+      "exceptions": [],
+      "buttons": [],
+      "markdown_count": 2,
+      "html_count": 4,
+      "title": [],
+      "subheader": []
+    },
+    "Download Report": {
+      "exceptions": [],
+      "buttons": [
+        "Go to Upload MRI \u2192"
+      ],
+      "markdown_count": 2,
+      "html_count": 4,
+      "title": [],
+      "subheader": []
+    }
+  },
+  "populated_pages_exceptions": 0,
+  "pdf_bytes": 240352,
+  "pdf_path": "D:\\NeuroAgeAI\\research_optimization\\AUDIT_SMOKE_Report.pdf"
+}

@@ -1,0 +1,15 @@
+{
+  "fitted_on": "val (N=346)",
+  "age_bias_alpha": -0.0950244391075656,
+  "age_bias_beta": 4.524588089339333,
+  "sigma_g0": 1.990428255316246,
+  "sigma_g1": 0.06601163335978986,
+  "branch_disagreement_p75": 7.6316,
+  "branch_disagreement_p90": 12.4259,
+  "branch_disagreement_p95": 17.0335,
+  "ncc_high_thresh": 0.72,
+  "ncc_mod_thresh": 0.65,
+  "template_ks_p90": 0.1545,
+  "val_mae_raw": 5.6411,
+  "val_mae_bias_corrected": 5.5807
+}

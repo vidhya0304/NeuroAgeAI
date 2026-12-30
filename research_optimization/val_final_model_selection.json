@@ -1,0 +1,83 @@
+[
+  {
+    "candidate": "2_E37_Blend_50SVC_50FixedMLP",
+    "train_5fold_cv_acc": 0.6964,
+    "train_5fold_cv_f1": 0.6642,
+    "val_acc": 0.7687,
+    "val_bal_acc": 0.7704,
+    "val_macro_f1": 0.7394,
+    "val_auc": 0.9375
+  },
+  {
+    "candidate": "1_E37_SVC_RBF",
+    "train_5fold_cv_acc": 0.6932,
+    "train_5fold_cv_f1": 0.6615,
+    "val_acc": 0.7612,
+    "val_bal_acc": 0.7227,
+    "val_macro_f1": 0.7314,
+    "val_auc": 0.9341
+  },
+  {
+    "candidate": "6_Joint_E37_MV96_MorphV2_SVC",
+    "train_5fold_cv_acc": 0.7695,
+    "train_5fold_cv_f1": 0.7368,
+    "val_acc": 0.7687,
+    "val_bal_acc": 0.7171,
+    "val_macro_f1": 0.723,
+    "val_auc": 0.9445
+  },
+  {
+    "candidate": "7_Joint_E37_MV96Fixed_MorphV2_SVC",
+    "train_5fold_cv_acc": 0.7679,
+    "train_5fold_cv_f1": 0.7337,
+    "val_acc": 0.7687,
+    "val_bal_acc": 0.7171,
+    "val_macro_f1": 0.723,
+    "val_auc": 0.9448
+  },
+  {
+    "candidate": "9_MetaBlend_E37Blend_plus_MV96SVC",
+    "train_5fold_cv_acc": -1.0,
+    "train_5fold_cv_f1": -1.0,
+    "val_acc": 0.7537,
+    "val_bal_acc": 0.7363,
+    "val_macro_f1": 0.7184,
+    "val_auc": 0.9454
+  },
+  {
+    "candidate": "8_Joint_E37_MV96_MorphV2_50SVC_50MLP",
+    "train_5fold_cv_acc": -1.0,
+    "train_5fold_cv_f1": -1.0,
+    "val_acc": 0.7463,
+    "val_bal_acc": 0.737,
+    "val_macro_f1": 0.7125,
+    "val_auc": 0.9459
+  },
+  {
+    "candidate": "5_MV96_FT896_MorphV2_SVC",
+    "train_5fold_cv_acc": 0.7726,
+    "train_5fold_cv_f1": 0.7423,
+    "val_acc": 0.7313,
+    "val_bal_acc": 0.7018,
+    "val_macro_f1": 0.6992,
+    "val_auc": 0.941
+  },
+  {
+    "candidate": "3_MV96_End2End_BestVal_TTA",
+    "train_5fold_cv_acc": -1.0,
+    "train_5fold_cv_f1": -1.0,
+    "val_acc": 0.6269,
+    "val_bal_acc": 0.6057,
+    "val_macro_f1": 0.5714,
+    "val_auc": 0.9028
+  },
+  {
+    "candidate": "4_MV96_End2End_FixedEp8_TTA",
+    "train_5fold_cv_acc": -1.0,
+    "train_5fold_cv_f1": -1.0,
+    "val_acc": 0.6045,
+    "val_bal_acc": 0.5899,
+    "val_macro_f1": 0.5481,
+    "val_auc": 0.9026
+  }
+]

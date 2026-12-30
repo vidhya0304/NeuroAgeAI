@@ -1,0 +1,26 @@
+{
+  "train_count": 2727,
+  "validation_count": 584,
+  "test_count": 585,
+  "total_aligned": 3896,
+  "excluded_rows": [
+    {
+      "split": "train",
+      "subject_id": "sub-010270",
+      "dataset": "DataSet-7_MPI-Leipzig",
+      "reason": "missing_or_nonfinite_age"
+    },
+    {
+      "split": "validation",
+      "subject_id": "sub-010293",
+      "dataset": "DataSet-7_MPI-Leipzig",
+      "reason": "missing_or_nonfinite_age"
+    }
+  ],
+  "cross_split_overlap": 0,
+  "global_intensity_min": 0.0,
+  "global_intensity_max": 0.9984394595934157,
+  "shape_errors": [],
+  "nan_vol_errors": [],
+  "zero_std_errors": []
+}
